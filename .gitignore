@@ -1,2 +1,8 @@
 .venv/
 .idea/
+
+# Python cache
+__pycache__/
+
+# Temporary experiments
+Scratch.py
